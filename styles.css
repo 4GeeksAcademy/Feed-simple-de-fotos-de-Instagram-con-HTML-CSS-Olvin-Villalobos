@@ -1,0 +1,47 @@
+body{
+    background:#EAEAEA;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+}
+
+.header{
+    background:white;
+    text-align:center;
+    padding:20px;
+    margin-bottom:40px;
+}
+
+.feed{
+    width:600px;
+    margin:auto;
+}
+
+.post{
+    background:white;
+    margin-bottom:40px;
+    border-radius:4px;
+    box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+}
+
+.post-header{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+}
+
+.title{
+    font-weight:bold;
+}
+
+.date{
+    color:gray;
+}
+
+.post-image img{
+    width:100%;
+    display:block;
+}
+
+.post-body{
+    padding:15px;
+}
